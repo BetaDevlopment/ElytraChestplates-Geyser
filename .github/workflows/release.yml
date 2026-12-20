@@ -1,5 +1,11 @@
 name: Release
 on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version, for example 1.0.0'
+        required: true
+        default: '1.0.0'
   push:
     tags: ['v*']
 permissions:
@@ -16,9 +22,9 @@ jobs:
       - name: Create the release
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.ref_name }}
+          TAG: ${{ github.event_name == 'workflow_dispatch' && format('v{0}', inputs.version) || github.ref_name }}
         run: |
-          gh release create "$TAG" \
+          gh release create "$TAG" --target "$GITHUB_SHA" \
             --title "Elytra Chestplates for Geyser ${TAG#v}" \
             --notes-file .github/release-notes.md \
             geyser/ElytraChestplates_Geyser.mcpack \
