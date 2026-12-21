@@ -38,6 +38,8 @@ In a smithing table, on Java and on Bedrock:
 | Base (middle) | A chestplate: leather, chainmail, iron, gold, diamond or netherite (copper from 1.21.9) |
 | Addition (right) | Elytra |
 
+<p align="center"><img src="images/showcase/recipes.png" alt="All smithing table recipes" width="700"></p>
+
 The result is the same chestplate with an elytra on its back. It says **Elytra: Equipped** in its lore.
 
 - **What it keeps:** everything from the chestplate: its enchantments, armor trim, name and durability. It protects like the chestplate and you can fly with it.
@@ -48,6 +50,30 @@ The result is the same chestplate with an elytra on its back. It says **Elytra: 
 - **On Bedrock:** right-click a smithing table (or type `/elytra`) and the plugin opens its own smithing table with the same three slots. The real Bedrock smithing table refuses this recipe.
 
 The slot order is the same in every version of the datapack, from 1.21.4 to 26.4.
+
+## Everything you can make
+
+### The 7 elytra chestplates
+
+| Elytra Leather Chestplate | Elytra Chainmail Chestplate | Elytra Iron Chestplate | Elytra Golden Chestplate | Elytra Diamond Chestplate | Elytra Netherite Chestplate | Elytra Copper Chestplate |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| <img src="images/items/elytra_leather_chestplate.png" width="64" alt="Elytra Leather Chestplate"> | <img src="images/items/elytra_chainmail_chestplate.png" width="64" alt="Elytra Chainmail Chestplate"> | <img src="images/items/elytra_iron_chestplate.png" width="64" alt="Elytra Iron Chestplate"> | <img src="images/items/elytra_golden_chestplate.png" width="64" alt="Elytra Golden Chestplate"> | <img src="images/items/elytra_diamond_chestplate.png" width="64" alt="Elytra Diamond Chestplate"> | <img src="images/items/elytra_netherite_chestplate.png" width="64" alt="Elytra Netherite Chestplate"> | <img src="images/items/elytra_copper_chestplate.png" width="64" alt="Elytra Copper Chestplate"> |
+| <img src="images/items/elytra_leather_chestplate_broken.png" width="48" alt="Broken Elytra Leather Chestplate"> | <img src="images/items/elytra_chainmail_chestplate_broken.png" width="48" alt="Broken Elytra Chainmail Chestplate"> | <img src="images/items/elytra_iron_chestplate_broken.png" width="48" alt="Broken Elytra Iron Chestplate"> | <img src="images/items/elytra_golden_chestplate_broken.png" width="48" alt="Broken Elytra Golden Chestplate"> | <img src="images/items/elytra_diamond_chestplate_broken.png" width="48" alt="Broken Elytra Diamond Chestplate"> | <img src="images/items/elytra_netherite_chestplate_broken.png" width="48" alt="Broken Elytra Netherite Chestplate"> | <img src="images/items/elytra_copper_chestplate_broken.png" width="48" alt="Broken Elytra Copper Chestplate"> |
+
+The bottom row is how each one looks when it's about to break (1 durability left).
+
+### With trims
+
+Every chestplate can get every trim material. The icon shows the trim colour:
+
+<p align="center"><img src="images/showcase/all_items.png" alt="All elytra chestplates with every trim material" width="900"></p>
+
+All 18 trim patterns work too. They show on the chestplate part when you wear it:
+
+<p align="center"><img src="images/showcase/patterns_iron_gold.png" alt="Trim patterns on an Elytra Iron Chestplate with a gold trim" width="700"></p>
+<p align="center"><img src="images/showcase/patterns_netherite_amethyst.png" alt="Trim patterns on an Elytra Netherite Chestplate with an amethyst trim" width="700"></p>
+
+That's 7 chestplates × 11 trim materials × 18 patterns, plus the 7 without a trim: **1393 looks**, all of them in the Bedrock pack.
 
 ## Bedrock look
 
