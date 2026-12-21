@@ -128,7 +128,7 @@ Good to know:
 
 ## Setup
 
-1. Put the datapack in your world's `datapacks` folder and set the Java resource pack as your server resource pack. **Using ItemsAdder?** Then ItemsAdder sends the server resource pack, so unzip `ElytraChestplates-ItemsAdder-1.21.4.zip` in `plugins/ItemsAdder/contents/` and run `/iazip` instead (Paper 1.21.4 only; for other versions add Sammcb's resource pack for your version to your ItemsAdder pack yourself). It leaves out the wing trim files and `armor_trims.json`, because the Customizable Elytras ItemsAdder pack has those.
+1. Put the datapack in your world's `datapacks` folder and set the Java resource pack as your server resource pack. **Using ItemsAdder?** Then ItemsAdder sends the server resource pack, so unzip `ElytraChestplates-ItemsAdder-1.21.4.zip` in `plugins/ItemsAdder/contents/` and run `/iazip` instead (Paper 1.21.4 only; for other versions add Sammcb's resource pack for your version to your ItemsAdder pack yourself). Its `armor_trims.json` and wing trim textures are the same files as in the Customizable Elytras ItemsAdder pack, so the two can be installed together.
 2. Put `CustomizableElytrasGeyser-1.3.0.jar` (or newer) and [packetevents](https://modrinth.com/plugin/packetevents) in `plugins/`.
 3. Put `ElytraChestplates_Geyser.mcpack` in `plugins/Geyser-Spigot/packs/`.
 4. Put `elytra_chestplates.json` in `plugins/Geyser-Spigot/custom_mappings/`.
@@ -177,6 +177,8 @@ You can run both datapacks on one server with the same plugin. On Java, both res
 
 **The item is purple and black on Java, and the "Safe Flight" advancement shows `advancements.end.elytra_chestplate.title`.** The Java resource pack isn't loaded: the datapack is, but the models and the advancement text are in Sammcb's resource pack. Add it to your server resource pack, or with ItemsAdder use `ElytraChestplates-ItemsAdder-1.21.4.zip`.
 
+**Trimmed elytra chestplates have purple and black wings on Java.** No pack on the server adds the wing trims to the trim atlas. Use the newest ItemsAdder zip from the release (it has them), or add Sammcb's `assets/minecraft/atlases/armor_trims.json` and `textures/trims/entity/wings/` to your resource pack.
+
 **On Bedrock the armor bar doesn't go up when you wear one.** Bedrock can only glide with a real elytra in the chest slot, so the wearer's own client sees an elytra there and counts 0 armor for it. You're still protected, the server uses the real chestplate. Only the armor bar on your own screen is off.
 
 **Bedrock players see a normal chestplate.** Check that `enable-custom-content` is on, the json is in `custom_mappings`, and that you did a full restart.
@@ -208,7 +210,7 @@ The vanilla textures have to be from 26.x (the trim palettes moved to `textures/
 |---|---|
 | `geyser/ElytraChestplates_Geyser.mcpack` | The Bedrock pack |
 | `geyser/elytra_chestplates.json` | The Geyser mappings |
-| `itemsadder/elytra_chestplates/` | Sammcb's Java resource pack (v1.1.0, 1.21.4) as ItemsAdder content; zipped for each release |
+| `itemsadder/elytra_chestplates/` | Sammcb's Java resource pack (v1.1.0, 1.21.4) as ItemsAdder content, with the shared wing trim atlas; zipped for each release |
 | `tools/generate.py` | Makes the pack and mappings |
 | `images/` | Images for this page |
 

@@ -2,7 +2,8 @@ Elytra Chestplates by Sammcb (MIT)
 https://modrinth.com/datapack/elytra-chestplates
 https://github.com/Sammcb/ElytraChestplatesDatapack
 
-ItemsAdder layout by GalaxyModz. Same files as the original v1.1.0 resource pack (1.21.4),
-without assets/minecraft/atlases/armor_trims.json and textures/trims/entity/wings: those
-come from the Customizable Elytras ItemsAdder pack (it has the real wing trims), so the two
-packs don't overwrite each other.
+ItemsAdder layout by GalaxyModz. Same files as the original v1.1.0 resource pack (1.21.4), except:
+- assets/minecraft/atlases/armor_trims.json and textures/trims/entity/wings are the same files as in
+  the Customizable Elytras ItemsAdder pack (real wing trims, all trim materials incl. the darker ones),
+  so both packs can be installed together without overwriting each other with different files.
+  Without these, a trimmed elytra chestplate shows purple and black wings on Java.
