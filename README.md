@@ -28,6 +28,27 @@ It only works on Java though, so I made this port to get it working for Bedrock 
 
 This is not an official release from Sammcb, all credit for the original goes to them.
 
+## How to make one
+
+In a smithing table, on Java and on Bedrock:
+
+| Slot | Item |
+|---|---|
+| Template (left) | Phantom membrane |
+| Base (middle) | A chestplate: leather, chainmail, iron, gold, diamond or netherite (copper from 1.21.9) |
+| Addition (right) | Elytra |
+
+The result is the same chestplate with an elytra on its back. It says **Elytra: Equipped** in its lore.
+
+- **What it keeps:** everything from the chestplate: its enchantments, armor trim, name and durability. It protects like the chestplate and you can fly with it.
+- **What it loses:** the elytra itself is used up. Its enchantments and durability are not kept.
+- **Durability:** it uses the chestplate's durability. Gliding stops when it's about to break, like a normal elytra. Repair it like the chestplate.
+- **Taking it apart:** there's no recipe to get the elytra back, so pick the chestplate you want to keep first.
+- **Trims:** put a trim on it in the smithing table like on any chestplate. The trim shows on the chestplate part, not on the wings.
+- **On Bedrock:** right-click a smithing table (or type `/elytra`) and the plugin opens its own smithing table with the same three slots. The real Bedrock smithing table refuses this recipe.
+
+The slot order is the same in every version of the datapack, from 1.21.4 to 26.4.
+
 ## Bedrock look
 
 <p align="center"><img src="images/icons.png" alt="Inventory icons" width="700"></p>
@@ -67,7 +88,7 @@ You also need the original datapack (`elytra-chestplates.zip`) and Java resource
 
 Good to know:
 - The copper elytra chestplate only exists from 1.21.9, because copper armor was added then.
-- In the 1.21.4 version the phantom membrane goes in the template slot and the elytra in the addition slot. From 1.21.5 it's the other way around. The Bedrock smithing table from the plugin reads the recipes from your server, so it always matches.
+- The Bedrock smithing table from the plugin reads the recipes from your server, so it always matches the datapack version you run.
 
 ## Requirements
 
