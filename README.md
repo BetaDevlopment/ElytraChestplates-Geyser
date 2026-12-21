@@ -164,7 +164,7 @@ The plugin lives in [Customizable Elytras for Geyser](https://github.com/BetaDev
 ## Credits
 
 - **Elytra Chestplates** (datapack, resource pack, textures and idea): [Sammcb](https://github.com/Sammcb), [Modrinth](https://modrinth.com/datapack/elytra-chestplates), [GitHub](https://github.com/Sammcb/ElytraChestplatesDatapack)
-- **Bedrock / Geyser port:** GalaxyModzz
+- **Bedrock / Geyser port:** GalaxyModz
   - support@galaxymodz.com
   - Discord: GalaxyModz
   - GitHub: [BetaDevlopment](https://github.com/BetaDevlopment)
