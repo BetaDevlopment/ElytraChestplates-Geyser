@@ -91,6 +91,7 @@ Everything for Bedrock is on the [latest release](../../releases/latest). One se
 |---|---|---|
 | `ElytraChestplates_Geyser.mcpack` | Bedrock resource pack | `plugins/Geyser-Spigot/packs/` |
 | `elytra_chestplates.json` | Geyser item mappings | `plugins/Geyser-Spigot/custom_mappings/` |
+| `ElytraChestplates-ItemsAdder-1.21.4.zip` | Sammcb's Java resource pack (v1.1.0, 1.21.4) as an ItemsAdder content folder, for servers that send their resource pack with ItemsAdder | `plugins/ItemsAdder/contents/` (optional) |
 | `CustomizableElytrasGeyser-1.3.0.jar` (or newer) | Companion plugin, from [Customizable Elytras for Geyser](https://github.com/BetaDevlopment/CustomizableElytras-Geyser/releases/latest) | `plugins/` |
 
 The plugin is shared with Customizable Elytras: one jar does both. If you run both datapacks, install it once.
@@ -127,7 +128,7 @@ Good to know:
 
 ## Setup
 
-1. Put the datapack in your world's `datapacks` folder and set the Java resource pack as your server resource pack.
+1. Put the datapack in your world's `datapacks` folder and set the Java resource pack as your server resource pack. **Using ItemsAdder?** Then ItemsAdder sends the server resource pack, so unzip `ElytraChestplates-ItemsAdder-1.21.4.zip` in `plugins/ItemsAdder/contents/` and run `/iazip` instead (Paper 1.21.4 only; for other versions add Sammcb's resource pack for your version to your ItemsAdder pack yourself). It leaves out the wing trim files and `armor_trims.json`, because the Customizable Elytras ItemsAdder pack has those.
 2. Put `CustomizableElytrasGeyser-1.3.0.jar` (or newer) and [packetevents](https://modrinth.com/plugin/packetevents) in `plugins/`.
 3. Put `ElytraChestplates_Geyser.mcpack` in `plugins/Geyser-Spigot/packs/`.
 4. Put `elytra_chestplates.json` in `plugins/Geyser-Spigot/custom_mappings/`.
@@ -174,6 +175,10 @@ You can run both datapacks on one server with the same plugin. On Java, both res
 
 ## Troubleshooting
 
+**The item is purple and black on Java, and the "Safe Flight" advancement shows `advancements.end.elytra_chestplate.title`.** The Java resource pack isn't loaded: the datapack is, but the models and the advancement text are in Sammcb's resource pack. Add it to your server resource pack, or with ItemsAdder use `ElytraChestplates-ItemsAdder-1.21.4.zip`.
+
+**On Bedrock the armor bar doesn't go up when you wear one.** Bedrock can only glide with a real elytra in the chest slot, so the wearer's own client sees an elytra there and counts 0 armor for it. You're still protected, the server uses the real chestplate. Only the armor bar on your own screen is off.
+
 **Bedrock players see a normal chestplate.** Check that `enable-custom-content` is on, the json is in `custom_mappings`, and that you did a full restart.
 
 **Bedrock players see a plain elytra instead of the chestplate.** You're on a newer Geyser build. Install packetevents and the plugin.
@@ -203,6 +208,7 @@ The vanilla textures have to be from 26.x (the trim palettes moved to `textures/
 |---|---|
 | `geyser/ElytraChestplates_Geyser.mcpack` | The Bedrock pack |
 | `geyser/elytra_chestplates.json` | The Geyser mappings |
+| `itemsadder/elytra_chestplates/` | Sammcb's Java resource pack (v1.1.0, 1.21.4) as ItemsAdder content; zipped for each release |
 | `tools/generate.py` | Makes the pack and mappings |
 | `images/` | Images for this page |
 

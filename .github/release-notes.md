@@ -1,8 +1,9 @@
-First release of the unofficial Geyser/Bedrock port of [Elytra Chestplates](https://modrinth.com/datapack/elytra-chestplates) by Sammcb.
+Unofficial the unofficial Geyser/Bedrock port of [Elytra Chestplates](https://modrinth.com/datapack/elytra-chestplates) by Sammcb.
 
 **Files**
 - `ElytraChestplates_Geyser.mcpack` → Geyser `packs/` folder
 - `elytra_chestplates.json` → Geyser `custom_mappings/` folder
+- `ElytraChestplates-ItemsAdder-1.21.4.zip` → `plugins/ItemsAdder/contents/` (optional): Sammcb's Java resource pack for 1.21.4 as ItemsAdder content, for servers that send their pack with ItemsAdder. Without the Java resource pack the item is purple and black on Java.
 
 **Also needed**
 - The Elytra Chestplates datapack + Java resource pack for your Minecraft version, see the version table in the [README](https://github.com/BetaDevlopment/ElytraChestplates-Geyser#the-datapack-for-your-version)

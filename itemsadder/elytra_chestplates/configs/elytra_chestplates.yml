@@ -1,0 +1,5 @@
+# Elytra Chestplates by Sammcb (v1.1.0, Minecraft 1.21.4), resource pack only.
+# ItemsAdder loads the files from ../resourcepack/
+# The datapack (elytra-chestplates.zip v1.1.0) still goes in world/datapacks/
+info:
+  namespace: elytrachestplates
